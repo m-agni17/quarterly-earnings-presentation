@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 2024 Earnings Report</title>
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
+    
+    <style>
+        .reveal .slides section.has-dark-background {
+            color: #fff;
+        }
+        
+        .financial-metric {
+            font-size: 2.5em;
+            color: #2c5aa0;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .growth-positive {
+            color: #27ae60;
+        }
+        
+        .growth-negative {
+            color: #e74c3c;
+        }
+        
+        .chart-container {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .presenter-info {
+            position: absolute;
+            bottom: 10px;
+            right: 20px;
+            font-size: 0.6em;
+            color: #666;
+        }
+        
+        .equation-highlight {
+            background: linear-gradient(45deg, #f093fb 0%, #f5576c 100%);
+            padding: 20px;
+            border-radius: 15px;
+            color: white;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Title Slide -->
+            <section data-background-gradient="linear-gradient(45deg, #2c5aa0, #1e3a8a)">
+                <h1 style="color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.5);">
+                    Q3 2024 Earnings Report
+                </h1>
+                <h3 style="color: #e0e7ff;">Financial Performance & Strategic Outlook</h3>
+                <p style="color: #c7d2fe; margin-top: 50px;">
+                    Presented by: Technical Consultant<br>
+                    <small>24ds1000065@ds.study.iitm.ac.in</small>
+                </p>
+                <aside class="notes">
+                    Welcome everyone to our Q3 2024 earnings presentation. Today we'll cover our financial performance, key metrics, and strategic outlook. This presentation uses modern web technologies to provide an interactive experience.
+                </aside>
+            </section>
+
+            <!-- Executive Summary - Markdown Slide -->
+            <section data-markdown>
+                <textarea data-template>
+                    ## Executive Summary
+                    
+                    ### Key Achievements Q3 2024
+                    
+                    - **Revenue Growth**: 15.2% YoY increase
+                    - **Digital Transformation**: 40% improvement in processing efficiency
+                    - **Risk Management**: Enhanced ML models deployed
+                    - **Customer Satisfaction**: 94% retention rate
+                    
+                    ---
+                    
+                    ### Strategic Focus Areas
+                    
+                    * Technology Innovation
+                    * Market Expansion
+                    * Operational Excellence
+                    * Regulatory Compliance
+                </textarea>
+                <aside class="notes">
+                    This slide provides a high-level overview of our quarterly performance. Notice the strong revenue growth and our continued focus on digital transformation initiatives.
+                </aside>
+            </section>
+
+            <!-- Financial Metrics with Fragments -->
+            <section>
+                <h2>Financial Performance Metrics</h2>
+                <div class="r-stack">
+                    <div class="fragment fade-up">
+                        <h3>Revenue</h3>
+                        <div class="financial-metric growth-positive">$2.4B</div>
+                        <p>↑ 15.2% YoY</p>
+                    </div>
+                    <div class="fragment fade-up">
+                        <h3>Net Income</h3>
+                        <div class="financial-metric growth-positive">$485M</div>
+                        <p>↑ 12.8% YoY</p>
+                    </div>
+                    <div class="fragment fade-up">
+                        <h3>ROE</h3>
+                        <div class="financial-metric">14.7%</div>
+                        <p>↑ 1.2% from Q2</p>
+                    </div>
+                </div>
+                <aside class="notes">
+                    Our financial metrics show strong performance across all key indicators. Revenue growth of 15.2% demonstrates our market position, while maintaining healthy profit margins.
+                </aside>
+            </section>
+
+            <!-- Risk Analysis with Mathematical Formulas -->
+            <section>
+                <h2>Risk Management Analytics</h2>
+                <div class="equation-highlight">
+                    <h3>Value at Risk (VaR) Calculation</h3>
+                    <p>Our 95% confidence VaR model:</p>
+                    \[VaR_{95\%} = \mu - 1.645 \times \sigma \times \sqrt{t}\]
+                </div>
+                
+                <div class="fragment fade-in">
+                    <h3>Portfolio Optimization</h3>
+                    \[E(R_p) = \sum_{i=1}^{n} w_i E(R_i)\]
+                    \[\sigma_p^2 = \sum_{i=1}^{n} \sum_{j=1}^{n} w_i w_j \sigma_{ij}\]
+                </div>
+                
+                <div class="fragment fade-in">
+                    <p><strong>Q3 Results:</strong> VaR reduced by 8.3% through enhanced diversification</p>
+                </div>
+                
+                <aside class="notes">
+                    Our risk management team has implemented advanced mathematical models. The VaR calculation helps us understand potential losses, while portfolio optimization ensures efficient capital allocation.
+                </aside>
+            </section>
+
+            <!-- Code Implementation -->
+            <section>
+                <h2>Technology Implementation</h2>
+                <h3>Automated Risk Assessment Algorithm</h3>
+                <pre><code class="python" data-line-numbers="1-3|5-8|10-15">
+import pandas as pd
+import numpy as np
+from sklearn.ensemble import RandomForestRegressor
+
+# Load market data and portfolio positions
+market_data = pd.read_csv('market_data.csv')
+portfolio = pd.read_csv('portfolio_positions.csv')
+risk_factors = calculate_risk_factors(market_data)
+
+# Machine Learning Risk Model
+def assess_portfolio_risk(portfolio, risk_factors):
+    model = RandomForestRegressor(n_estimators=100)
+    model.fit(risk_factors, historical_returns)
+    
+    risk_score = model.predict(portfolio.values.reshape(1, -1))
+    return risk_score[0]
+
+# Real-time risk monitoring
+current_risk = assess_portfolio_risk(portfolio, risk_factors)
+print(f"Current Portfolio Risk Score: {current_risk:.3f}")
+                </code></pre>
+                <aside class="notes">
+                    This code demonstrates our automated risk assessment system. We use machine learning to continuously monitor portfolio risk and provide real-time insights to our trading teams.
+                </aside>
+            </section>
+
+            <!-- Interactive Chart Simulation -->
+            <section>
+                <h2>Revenue Trend Analysis</h2>
+                <div class="chart-container">
+                    <canvas id="revenueChart" width="800" height="400"></canvas>
+                </div>
+                <div class="fragment fade-in">
+                    <button onclick="updateChart()" style="background: #2c5aa0; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">
+                        Update Real-time Data
+                    </button>
+                </div>
+                <aside class="notes">
+                    This interactive chart shows our revenue trends. The data can be updated in real-time during the presentation to show the latest figures.
+                </aside>
+            </section>
+
+            <!-- Strategic Initiatives with Fragments -->
+            <section>
+                <h2>Strategic Initiatives 2024-2025</h2>
+                <div class="r-stack">
+                    <div class="fragment current-visible">
+                        <h3>🚀 Digital Innovation</h3>
+                        <ul>
+                            <li>AI-powered trading algorithms</li>
+                            <li>Blockchain settlement systems</li>
+                            <li>Real-time analytics dashboard</li>
+                        </ul>
+                    </div>
+                    <div class="fragment current-visible">
+                        <h3>🌐 Market Expansion</h3>
+                        <ul>
+                            <li>Asia-Pacific presence</li>
+                            <li>ESG investment products</li>
+                            <li>Retail banking services</li>
+                        </ul>
+                    </div>
+                    <div class="fragment current-visible">
+                        <h3>🛡️ Risk Management</h3>
+                        <ul>
+                            <li>Enhanced compliance systems</li>
+                            <li>Stress testing protocols</li>
+                            <li>Cybersecurity improvements</li>
+                        </ul>
+                    </div>
+                </div>
+                <aside class="notes">
+                    Our strategic initiatives focus on three key areas. Each represents significant investment and expected returns. The digital innovation track alone represents $50M in planned investments.
+                </aside>
+            </section>
+
+            <!-- Performance Dashboard -->
+            <section data-background-color="#1a1a1a">
+                <h2 style="color: white;">Q3 Performance Dashboard</h2>
+                <div style="display: flex; justify-content: space-around; color: white;">
+                    <div class="fragment zoom-in">
+                        <h4>Assets Under Management</h4>
+                        <div class="financial-metric" style="color: #4ade80;">$127.3B</div>
+                        <p>↑ 8.4%</p>
+                    </div>
+                    <div class="fragment zoom-in">
+                        <h4>Net Interest Margin</h4>
+                        <div class="financial-metric" style="color: #60a5fa;">3.24%</div>
+                        <p>↑ 0.15%</p>
+                    </div>
+                    <div class="fragment zoom-in">
+                        <h4>Efficiency Ratio</h4>
+                        <div class="financial-metric" style="color: #f59e0b;">62.1%</div>
+                        <p>↓ 2.3%</p>
+                    </div>
+                </div>
+                <aside class="notes">
+                    The dashboard shows our key performance indicators. The efficiency ratio improvement demonstrates our operational excellence initiatives are working effectively.
+                </aside>
+            </section>
+
+            <!-- Future Outlook -->
+            <section>
+                <h2>Q4 2024 Outlook & Targets</h2>
+                <div class="fragment fade-right">
+                    <h3>Financial Projections</h3>
+                    <p>Expected revenue growth: <span class="growth-positive">12-15%</span></p>
+                    <p>Target ROE: <span class="financial-metric" style="font-size: 1.5em;">16.2%</span></p>
+                </div>
+                
+                <div class="fragment fade-left">
+                    <h3>Key Initiatives</h3>
+                    <ul>
+                        <li class="fragment">Launch of new mobile banking platform</li>
+                        <li class="fragment">Implementation of quantum-resistant encryption</li>
+                        <li class="fragment">Expansion into sustainable finance products</li>
+                    </ul>
+                </div>
+                <aside class="notes">
+                    Looking ahead to Q4, we have ambitious but achievable targets. The mobile platform launch is particularly important for capturing younger demographics.
+                </aside>
+            </section>
+
+            <!-- Thank You Slide -->
+            <section data-background-gradient="linear-gradient(45deg, #667eea, #764ba2)">
+                <h1 style="color: white;">Thank You</h1>
+                <h3 style="color: #e0e7ff;">Questions & Discussion</h3>
+                <div class="presenter-info" style="color: white; position: static; margin-top: 100px;">
+                    <p>Technical Consultant</p>
+                    <p>📧 24ds1000065@ds.study.iitm.ac.in</p>
+                    <p>📊 Interactive presentation powered by RevealJS</p>
+                </div>
+                <aside class="notes">
+                    This concludes our Q3 earnings presentation. I'm now open for questions about our financial performance, strategic initiatives, or technical implementations.
+                </aside>
+            </section>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        // Initialize RevealJS
+        Reveal.initialize({
+            width: 1280,
+            height: 720,
+            margin: 0.04,
+            controls: true,
+            progress: true,
+            center: true,
+            touch: true,
+            loop: false,
+            rtl: false,
+            navigationMode: 'default',
+            shuffle: false,
+            fragments: true,
+            fragmentInURL: false,
+            embedded: false,
+            help: true,
+            pause: true,
+            showNotes: false,
+            autoPlayMedia: null,
+            preloadIframes: null,
+            autoSlide: 0,
+            autoSlideStoppable: true,
+            autoSlideMethod: 'navigateNext',
+            defaultTiming: null,
+            mouseWheel: false,
+            previewLinks: false,
+            postMessage: true,
+            postMessageEvents: false,
+            focusBodyOnPageVisibilityChange: true,
+            transition: 'slide',
+            transitionSpeed: 'default',
+            backgroundTransition: 'fade',
+            parallaxBackgroundImage: '',
+            parallaxBackgroundSize: '',
+            parallaxBackgroundRepeat: '',
+            parallaxBackgroundPosition: '',
+            parallaxBackgroundHorizontal: null,
+            parallaxBackgroundVertical: null,
+            view: 'full',
+            display: 'block',
+            hideInactiveCursor: true,
+            hideCursorTime: 5000,
+            
+            // Configure plugins
+            math: {
+                mathjax: 'https://cdn.jsdelivr.net/gh/mathjax/mathjax@2.7.8/MathJax.js',
+                config: 'TeX-AMS_HTML-full',
+                TeX: {
+                    Macros: {
+                        RR: "{\\bf R}",
+                        bold: ["{\\bf #1}", 1]
+                    }
+                }
+            },
+            
+            plugins: [
+                RevealMarkdown,
+                RevealHighlight,
+                RevealMath,
+                RevealNotes
+            ]
+        });
+
+        // Interactive Chart Function
+        let chartInstance = null;
+        
+        function createChart() {
+            const ctx = document.getElementById('revenueChart');
+            if (!ctx) return;
+            
+            const data = {
+                labels: ['Q1 2023', 'Q2 2023', 'Q3 2023', 'Q4 2023', 'Q1 2024', 'Q2 2024', 'Q3 2024'],
+                datasets: [{
+                    label: 'Revenue (Billions $)',
+                    data: [1.8, 1.9, 2.0, 2.1, 2.2, 2.3, 2.4],
+                    borderColor: '#4ade80',
+                    backgroundColor: 'rgba(74, 222, 128, 0.1)',
+                    tension: 0.4,
+                    fill: true
+                }, {
+                    label: 'Net Income (Billions $)',
+                    data: [0.32, 0.35, 0.38, 0.41, 0.43, 0.46, 0.485],
+                    borderColor: '#60a5fa',
+                    backgroundColor: 'rgba(96, 165, 250, 0.1)',
+                    tension: 0.4,
+                    fill: true
+                }]
+            };
+
+            const config = {
+                type: 'line',
+                data: data,
+                options: {
+                    responsive: true,
+                    plugins: {
+                        title: {
+                            display: true,
+                            text: 'Financial Performance Trend',
+                            color: 'white',
+                            font: {
+                                size: 16
+                            }
+                        },
+                        legend: {
+                            labels: {
+                                color: 'white'
+                            }
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            ticks: {
+                                color: 'white'
+                            },
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.1)'
+                            }
+                        },
+                        x: {
+                            ticks: {
+                                color: 'white'
+                            },
+                            grid: {
+                                color: 'rgba(255, 255, 255, 0.1)'
+                            }
+                        }
+                    }
+                }
+            };
+
+            if (chartInstance) {
+                chartInstance.destroy();
+            }
+            
+            chartInstance = new Chart(ctx, config);
+        }
+
+        function updateChart() {
+            if (!chartInstance) return;
+            
+            // Simulate real-time data update
+            const newData = chartInstance.data.datasets[0].data.map(val => 
+                val + (Math.random() - 0.5) * 0.1
+            );
+            
+            chartInstance.data.datasets[0].data = newData;
+            chartInstance.update('active');
+            
+            // Show update notification
+            const notification = document.createElement('div');
+            notification.innerHTML = '📊 Data Updated!';
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: #27ae60;
+                color: white;
+                padding: 10px 20px;
+                border-radius: 5px;
+                z-index: 1000;
+                animation: fadeInOut 2s ease-in-out;
+            `;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                if (notification.parentNode) {
+                    notification.parentNode.removeChild(notification);
+                }
+            }, 2000);
+        }
+
+        // Event listeners
+        Reveal.addEventListener('slidechanged', function(event) {
+            // Create chart when we reach the chart slide
+            if (event.currentSlide.querySelector('#revenueChart')) {
+                setTimeout(createChart, 500);
+            }
+        });
+
+        // Add CSS animation for notification
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes fadeInOut {
+                0% { opacity: 0; transform: translateX(100%); }
+                20% { opacity: 1; transform: translateX(0); }
+                80% { opacity: 1; transform: translateX(0); }
+                100% { opacity: 0; transform: translateX(100%); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
